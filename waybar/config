@@ -87,18 +87,18 @@
   "cpu": {
     "format": "CPU:{usage}%",
     "interval": 2,
-    "on-click": "sakura -x btop"
+    "on-click": "$TERM btop"
   },
   "memory": {
     "format": "RAM:{percentage}%",
     "interval": 2,
-    "on-click": "sakura -x btop"
+    "on-click": "$TERM btop"
   },
   "temperature": {
     "format": "Temp:{temperatureC}°C",
     "critical-threshold": 80,
     "interval": 2,
-    "on-click": "sakura -x btop"
+    "on-click": "$TERM btop"
   },
   "network": {
     "format-wifi": "{icon}   {bandwidthDownBytes}  {bandwidthUpBytes}",

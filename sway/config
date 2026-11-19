@@ -64,6 +64,8 @@ output DP-2 scale 1
        xkb_layout "us,ara"
        xkb_options "grp:alt_shift_toggle"
    }
+
+   input type:keyboard xkb_numlock enabled
 #
 # You can also configure each device individually.
 # Read `man 5 sway-input` for more information about this section.

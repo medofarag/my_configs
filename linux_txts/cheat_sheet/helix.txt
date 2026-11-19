@@ -1,0 +1,404 @@
+Helix Editor keyboard shortcuts
+https://shortcut-tools.com/en/shortcuts/helix/
+
+Normal mode movement
+Move left	h / Left
+Move down	j / Down
+Move up	k / Up
+Move right	l / Right
+Move to next word start	w
+Move to previous word start	b
+Move to next word end	e
+Move to next WORD start	W
+Move to previous WORD start	B
+Move to next WORD end	E
+Find till next character	t
+Find next character	f
+Find till previous character	T
+Find previous character	F
+Go to line number	G
+Repeat last motion	Alt + .
+Move to line start	Home
+Move to line end	End
+Move page up	Ctrl + B / Page Up
+Move page down	Ctrl + F / Page Down
+Move half page up	Ctrl + U
+Move half page down	Ctrl + D
+Jump forward in jumplist	Ctrl + I
+Jump backward in jumplist	Ctrl + O
+Save selection to jumplist	Ctrl + S
+
+Changes
+Replace with a character	r
+Replace with yanked text	R
+Switch case	~
+Convert to lower case	`
+Convert to upper case	Alt + `
+Insert before selection	i
+Append after selection	a
+Insert at line start	I
+Insert at line end	A
+Open line below	o
+Open line above	O
+Repeat last insert	.
+Undo change	u
+Redo change	U
+Move backward in history	Alt + u
+Move forward in history	Alt + U
+Yank selection	y
+Paste after selection	p
+Paste before selection	P
+Select a register	"
+Indent selection	>
+Unindent selection	<
+Format selection	=
+Delete selection	d
+Delete without yanking	Alt + d
+Change selection	c
+Change without yanking	Alt + c
+Increment number	Ctrl + A
+Decrement number	Ctrl + X
+Record macro	Q
+Replay macro	q
+
+Shell
+Pipe through shell command	|
+Pipe to shell command	Alt + |
+Insert shell command output	!
+Append shell command output	Alt + !
+Filter selections by shell command	$
+Suspend to shell	Ctrl + Z
+
+Selection manipulation
+Select regex matches	s
+Split selection on regex	S
+Split selection on newlines	Alt + s
+Merge selections	Alt + -
+Merge consecutive selections	Alt + _
+Align selections in columns	&
+Trim whitespace from selection	_
+Collapse selection to cursor	;
+Flip cursor and anchor	Alt + ;
+Make selections face forward	Alt + :
+Keep only primary selection	,
+Remove primary selection	Alt + ,
+Copy selection to next line	C
+Copy selection to previous line	Alt + C
+Rotate main selection backward	(
+Rotate main selection forward	)
+Rotate selection contents backward	Alt + (
+Rotate selection contents forward	Alt + )
+Select entire file	%
+Select current line	x
+Extend to line bounds	X
+Shrink to line bounds	Alt + x
+Join lines in selection	J
+Join lines and select spaces	Alt + J
+Keep selections matching regex	K
+Remove selections matching regex	Alt + K
+Toggle comments	Ctrl + C
+Expand to parent syntax node	Alt + o / Alt + Up
+Shrink syntax node selection	Alt + i / Alt + Down
+Select previous sibling node	Alt + p / Alt + Left
+Select next sibling node	Alt + n / Alt + Right
+Select all sibling nodes	Alt + a
+Select all child nodes	Alt + I / Alt + Shift + Down
+Move to parent node end	Alt + e
+Move to parent node start	Alt + b
+
+Search
+Search for regex pattern	/
+Search backward	?
+Select next search match	n
+Select previous search match	N
+Search for selection as word	*
+Search for selection	Alt + *
+
+Minor modes
+Enter select mode	v
+Enter goto mode	g
+Enter match mode	m
+Enter command mode	:
+Enter view mode	z
+Enter sticky view mode	Z
+Enter window mode	Ctrl + W
+Enter space mode	Space
+
+View mode
+Center line vertically	zz / zc
+Align line to top	zt
+Align line to bottom	zb
+Align line to middle	zm
+Scroll view down	zj / z, Down
+Scroll view up	zk / z, Up
+Move page down	z, Ctrl + F / z, Page Down
+Move page up	z, Ctrl + B / z, Page Up
+Move half page up	z, Ctrl + U
+Move half page down	z, Ctrl + D
+Move half page up	z, Backspace
+Move half page down	z, Space
+Search for regex pattern	z/
+Search backward	z?
+Select next search match	zn
+Select previous search match	zN
+
+Goto mode
+Go to file start	gg
+Go to column	g|
+Go to last line	ge
+Go to files in selections	gf
+Go to line start	gh
+Go to line end	gl
+Go to first non-blank	gs
+Go to top of window	gt
+Go to center of window	gc
+Go to bottom of window	gb
+Go to definition	gd
+Go to declaration	gD
+Go to type definition	gy
+Go to references	gr
+Go to implementation	gi
+Go to last accessed file	ga
+Go to last modified file	gm
+Go to next buffer	gn
+Go to previous buffer	gp
+Go to last modification	g.
+Move down one textual line	gj
+Move up one textual line	gk
+Go to word by label	gw
+
+Match mode
+Go to matching bracket	mm
+Surround add	ms
+Surround replace	mr
+Surround delete	md
+Select around object	ma
+Select inside object	mi
+
+Window mode
+Switch to next window	Ctrl + W, w
+Split vertically	Ctrl + W, v
+Split horizontally	Ctrl + W, s
+Open selected files in splits	Ctrl + W, f
+Open selected files side by side	Ctrl + W, F
+Move to left split	Ctrl + W, h / Ctrl + W, Left
+Move to split below	Ctrl + W, j / Ctrl + W, Down
+Move to split above	Ctrl + W, k / Ctrl + W, Up
+Move to right split	Ctrl + W, l / Ctrl + W, Right
+Close current window	Ctrl + W, q
+Keep only current window	Ctrl + W, o
+Swap with left split	Ctrl + W, H
+Swap with split below	Ctrl + W, J
+Swap with split above	Ctrl + W, K
+Swap with right split	Ctrl + W, L
+Transpose splits	Space, wt
+New scratch buffer below	Space, wns
+New scratch buffer on the right	Space, wnv
+
+Space mode
+Open file picker	Space, f
+File picker at working directory	Space, F
+Open file explorer	Space, e
+File explorer at buffer directory	Space, E
+Open buffer picker	Space, b
+Open jumplist picker	Space, j
+Open changed file picker	Space, g
+Show documentation	Space, k
+Open document symbol picker	Space, s
+Open workspace symbol picker	Space, S
+Open document diagnostics picker	Space, d
+Open workspace diagnostics picker	Space, D
+Rename symbol	Space, r
+Apply code action	Space, a
+Select symbol references	Space, h
+Open last picker	Space, '
+Toggle comments	Space, c
+Toggle block comments	Space, C
+Toggle line comments	Space, Alt + c
+Paste clipboard after	Space, p
+Paste clipboard before	Space, P
+Yank to clipboard	Space, y
+Copy main selection to clipboard	Space, Y
+Replace with clipboard	Space, R
+Global search	Space, /
+Open command palette	Space, ?
+
+Debug menu
+Launch debug target	Space, Gl
+Restart debug session	Space, Gr
+Toggle breakpoint	Space, Gb
+Continue execution	Space, Gc
+Pause execution	Space, Gh
+Step in	Space, Gi
+Step out	Space, Go
+Step to next	Space, Gn
+List variables	Space, Gv
+End debug session	Space, Gt
+Edit breakpoint condition	Space, G, Ctrl + C
+Edit breakpoint log message	Space, G, Ctrl + L
+Switch thread	Space, Gst
+Switch stack frame	Space, Gsf
+Enable exception breakpoints	Space, Ge
+Disable exception breakpoints	Space, GE
+
+Unimpaired
+Go to next diagnostic	]d
+Go to previous diagnostic	[d
+Go to last diagnostic	]D
+Go to first diagnostic	[D
+Go to next function	]f
+Go to previous function	[f
+Jump to next type definition	]t
+Jump to previous type definition	[t
+Go to next argument	]a
+Go to previous argument	[a
+Go to next comment	]c
+Go to previous comment	[c
+Go to next test	]T
+Go to previous test	[T
+Go to next paragraph	]p
+Go to previous paragraph	[p
+Go to next change	]g
+Go to previous change	[g
+Go to last change	]G
+Go to first change	[G
+Go to next pairing	]e
+Go to previous pairing	[e
+Add newline below	], Space
+Add newline above	[, Space
+
+Insert mode
+Switch to normal mode	Esc
+Commit undo checkpoint	Ctrl + S
+Trigger autocomplete	Ctrl + X
+Insert register content	Ctrl + R
+Delete previous word	Ctrl + W / Alt + Backspace
+Delete next word	Alt + d / Alt + Delete
+Delete to line start	Ctrl + U
+Delete to line end	Ctrl + K
+Delete previous character	Ctrl + H / Backspace / Shift + Backspace
+Delete next character	Ctrl + D / Delete
+Insert new line	Ctrl + J / Enter
+Smart tab	Tab
+Insert tab character	Shift + Tab
+Move to previous line	Up
+Move to next line	Down
+Move back one character	Left
+Move forward one character	Right
+Move one page up	Page Up
+Move one page down	Page Down
+Go to line start	Home
+Go to line end	End
+
+Select mode
+Return to normal mode	v
+Exit select mode	Esc
+Extend left	h / Left
+Extend right	l / Right
+Extend down	j / Down
+Extend up	k / Up
+Extend to next word start	w
+Extend to previous word start	b
+Extend to next word end	e
+Extend to next WORD start	W
+Extend to previous WORD start	B
+Extend to next WORD end	E
+Extend till next character	t
+Extend to next character	f
+Extend till previous character	T
+Extend to previous character	F
+Add next search match	n
+Add previous search match	N
+Extend to file start	gg
+Extend to last line	ge
+Extend down one textual line	gj
+Extend up one textual line	gk
+Extend to line end	gl
+Extend to line start	Home
+Extend to line end	End
+Extend to word by label	gw
+Extend to parent node end	Alt + e
+Extend to parent node start	Alt + b
+
+Completion menu and popups
+Scroll popup up	Ctrl + U
+Scroll popup down	Ctrl + D
+Previous completion entry	Shift + Tab / Ctrl + P / Up
+Next completion entry	Tab / Ctrl + N / Down
+Accept completion	Enter
+Reject completion	Ctrl + C
+Previous signature	Alt + p
+Next signature	Alt + n
+
+Picker
+Previous entry	Shift + Tab / Up / Ctrl + P
+Next entry	Tab / Down / Ctrl + N
+Scroll one page up	Page Up / Ctrl + U
+Scroll one page down	Page Down / Ctrl + D
+Go to first entry	Home
+Go to last entry	End
+Open selected entry	Enter
+Open in background	Alt + Enter
+Open in horizontal split	Ctrl + S
+Open in vertical split	Ctrl + V
+Toggle preview	Ctrl + T
+Close picker	Esc / Ctrl + C
+
+Prompt
+Close prompt	Esc / Ctrl + C
+Move back one word	Alt + b / Ctrl + Left
+Move back one character	Ctrl + B / Left
+Move forward one word	Alt + f / Ctrl + Right
+Move forward one character	Ctrl + F / Right
+Move to prompt end	Ctrl + E / End
+Move to prompt start	Ctrl + A / Home
+Delete previous word	Ctrl + W / Alt + Backspace / Ctrl + Backspace
+Delete next word	Alt + d / Alt + Delete / Ctrl + Delete
+Delete to start of input	Ctrl + U
+Delete to end of input	Ctrl + K
+Delete previous character	Backspace / Ctrl + H / Shift + Backspace
+Delete next character	Delete / Ctrl + D
+Insert word under cursor	Ctrl + S
+Previous history entry	Ctrl + P / Up
+Next history entry	Ctrl + N / Down
+Insert contents of a register	Ctrl + R
+Next completion item	Tab
+Previous completion item	Shift + Tab
+Open selected item	Enter
+
+Typed commands
+Write buffer to disk	:w
+Force write	:w!
+Close current view	:q
+Write and close view	:wq
+Write all buffers	:wa
+Close all views	:qa
+Write all and close	:wqa
+Open a file	:open
+New scratch buffer	:new
+Close current buffer	:bc
+Close other buffers	:bco
+Write if modified	:update
+Reload from disk	:reload
+Open file in vertical split	:vs
+Open file in horizontal split	:hs
+Format file	:format
+Change theme	:theme
+Set config option	:set
+Toggle config option	:toggle
+Set buffer language	:lang
+Open user config	:config-open
+Reload user config	:config-reload
+Open the tutorial	:tutor
+Run shell command	:sh
+Pipe selections to shell command	:pipe
+Sort selections	:sort
+Hard-wrap selected lines	:reflow
+Restart language servers	:lsp-restart
+Open log file	:log-open
+Change working directory	:cd
+Show working directory	:pwd
+Go to line number	:goto
+Go back in edit history	:earlier
+Move file to new path	:move
+

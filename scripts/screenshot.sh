@@ -1,5 +1,5 @@
 #!/bin/bash
-
+appname="Screenshot Script"
 filename=screenshot_$(date +%Y-%m-%d_%H-%M-%S).png
  
 mkdir -p ~/.cache/screenshot-script/
@@ -20,7 +20,7 @@ case $choice in
       mkdir -p ~/Pictures/Screenshots
     fi
     mv ~/.cache/screenshot-script/$filename ~/Pictures/Screenshots
-    notify-send "screenshot saved as $filename";;
+    notify-send --expire-time 2000 "$appname" "screenshot saved as ~/Pictures/Screenshots/$filename";;
   "Edit")
     if [ ! command -v pinta &> /dev/null ]; then
       zenity --error --text="pinta is not installed"
@@ -29,9 +29,12 @@ case $choice in
       pinta ~/.cache/screenshot-script/$filename
       mv ~/.cache/screenshot-script/$filename ~/Pictures/Screenshots
     fi
+    notify-send --expire-time 2000 "$appname" "screenshot saved as ~/Pictures/Screenshots/$filename"
     exit;;
   "Copy")
-    wl-copy --type image/png < ~/.cache/screenshot-script/$filename;;
+    wl-copy --type image/png < ~/.cache/screenshot-script/$filename
+    rm ~/.cache/screenshot-script/$filename ~/Pictures/Screenshots
+    notify-send --expire-time 2000 "$appname" "Screenshot Copied!";;
   *)
     exit;;
 esac
