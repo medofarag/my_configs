@@ -1,12 +1,12 @@
 source ~/.config/bash/aliases.sh
 source ~/.config/bash/functions.sh
-#
-# ~/.bashrc
-#
 
-# If not running interactively, don't do anything
-[[ $- != *i* ]] && return
+export HISTSIZE=10000
+export HISTFILESIZE=20000
+export HISTCONTROL=ignoredups:erasedups
+export PROMPT_COMMAND="history -a; history -c; history -r; $PROMPT_COMMAND"
 
-PS1='[\u@\h \W]\$ '
+# eval $(ssh-agent)
+eval "$(zoxide init bash)"
 
-alias reload=source ~/.bashrc
+source ~/.local/share/blesh/ble.sh

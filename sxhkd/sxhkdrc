@@ -1,0 +1,23 @@
+super + e
+  spacefm
+
+super + shift + b
+  exec /home/medo/Programs/helium-0.15.3.1-x86_64.AppImage
+
+alt + shift + a
+  exec /home/medo/scripts/keylayout_xorg.sh
+
+xf86audioraisevolume
+  wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.05+ -l 2.0
+
+shift+xf86audioraisevolume
+  wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.01+ -l 2.0
+
+xf86audiolowervolume
+  wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.05-
+
+shift+xf86audiolowervolume
+  wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.01-
+
+xf86audiomute
+  wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle

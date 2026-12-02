@@ -14,17 +14,17 @@ exec syncthing serve --no-browser
 exec xwayland-sattellite
 exec wl-paste --type text --watch cliphist store
 exec wl-paste --type image --watch cliphist store
-
+exec docker start convertx freshrss
 # Logo key. Use Mod1 for Alt.
 set $mod Mod4
 # Your preferred terminal emulator
 set $term st
 # Your preferred application launcher
 set $menu fuzzel
-set $filemanager thunar
+set $filemanager pcmanfm
 set $texteditor janus
 set $emojiselector bemoji
-set $browser zen-browser
+set $browser helium-browser
 set $screenlocker swaylock
 ### Output configuration
 #

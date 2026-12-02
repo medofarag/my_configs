@@ -14,6 +14,7 @@
     // "custom/recorder",
     "custom/qrcode",
     "custom/colorpick",
+    "custom/ocr",
     "tray"
   ],
   "modules-center": [],
@@ -48,13 +49,19 @@
     "format": "🎥",
     "on-click": "blue-recorder"
   },
+  "custom/ocr": {
+    "format": "OCR",
+    "on-click": "bash ~/scripts/ocr.sh"
+  },
   "custom/qrcode": {
     "format": "🔳",
-    "on-click": "bash ~/scripts/qrcode.sh"
+    "on-click": "bash ~/scripts/qrcode.sh",
+    "tooltip-format": "QRcode scanner"
   },
   "custom/colorpick":{
     "format": "🎨",
-    "on-click": "bash ~/scripts/picker.sh"
+    "on-click": "bash ~/scripts/picker.sh",
+    "tooltip-format": "Colorpicker"
   },
   "custom/weather": {
     "exec": "wttrbar",
