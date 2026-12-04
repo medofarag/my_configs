@@ -11,7 +11,6 @@
 /home/medo/.config/fnott 
 /home/medo/.config/mpv 
 /home/medo/.config/omf 
-/home/medo/scripts 
 /home/medo/.config/home-manager 
 /home/medo/Documents/linux_txts 
 /home/medo/builds/st 
