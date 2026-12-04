@@ -4,13 +4,22 @@ _date=$(date +%Y-%m-%d_%H-%M-%S)
 imagename=image_$_date
 outputfilename=output_$_date
 
-screen=$(slurp)
+screen=$(samurai-select -A)
+
+if [ ! $? = 0 ]; then
+  exit;
+fi
+
 grim -g "$screen" ~/.cache/ocr-script/$imagename
 
 target=$(zenity --question --switch --text="Choose The LANG" \
                --extra-button="eng"\
                --extra-button="ara"\
                --extra-button="ara,eng")
+
+if [ $target = "" ]; then
+  exit;
+fi
 
 tesseract ~/.cache/ocr-script/$imagename ~/.cache/ocr-script/$outputfilename -l $target
 

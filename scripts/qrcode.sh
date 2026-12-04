@@ -1,1 +1,1 @@
-grim -g "$(slurp)" - | zbarimg -q --raw - | wl-copy
+grim -g "$(samurai-select -A)" - | zbarimg -q --raw - | wl-copy

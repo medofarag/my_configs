@@ -4,7 +4,7 @@ filename=screenshot_$(date +%Y-%m-%d_%H-%M-%S).png
  
 mkdir -p ~/.cache/screenshot-script/
 
-region=$(slurp) || exit 0
+region=$(samurai-select -A) || exit 0
 
 grim -g "$region" ~/.cache/screenshot-script/$filename
 

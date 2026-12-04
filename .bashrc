@@ -9,4 +9,4 @@ export PROMPT_COMMAND="history -a; history -c; history -r; $PROMPT_COMMAND"
 # eval $(ssh-agent)
 eval "$(zoxide init bash)"
 
-source ~/.local/share/blesh/ble.sh
+# source ~/.local/share/blesh/ble.sh

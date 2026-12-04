@@ -259,7 +259,7 @@ bindsym $mod+r mode "resize"
 # Flameshot
 #
     # take quick screenshot
-    bindsym Print exec grim /home/medo/Pictures/Screenshots/screenshot_$(date +%Y-%m-%d_%H-%M-%S).png
+    bindsym Print exec grim /home/medo/Pictures/Screenshots/screenshot_$(date +%Y-%m-%d_%H-%M-%S).png && notify-send --expire-time 2000 "Screenshot saved"
     
     # screenshot of a selected part of the screen
     bindsym $mod+shift+x exec bash ~/scripts/screenshot.sh 
