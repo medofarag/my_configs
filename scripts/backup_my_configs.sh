@@ -1,5 +1,5 @@
 #!/bin/bash
-cp -r $(cat backup.txt) ~/my_configs
+cp -r $(cat backup_list.txt) ~/my_configs
 
 cd ~/my_configs/
 git add .

@@ -1,0 +1,7 @@
+theme = "jetbrains_dark"
+[editor]
+mouse = true
+default-yank-register = "+"
+
+[keys.normal]
+C-g = [":new", ":insert-output gitui", ":buffer-close!", ":redraw"]
