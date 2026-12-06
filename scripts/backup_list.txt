@@ -5,7 +5,6 @@
 /home/medo/scripts 
 /home/medo/.config/helix/config.toml
 /home/medo/.config/tmux
-/home/medo/.config/kastsrc
 /home/medo/.config/sway
 /home/medo/.config/waybar
 /home/medo/.config/fuzzel
