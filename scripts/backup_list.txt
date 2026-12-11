@@ -12,9 +12,11 @@
 /home/medo/.config/mpv 
 /home/medo/.config/omf 
 /home/medo/.config/home-manager 
+/home/medo/.config/kdeglobals
 /home/medo/Documents/linux_txts 
 /home/medo/builds/st 
 /home/medo/.config/sxhkd 
 /home/medo/.bashrc 
 /home/medo/.gitconfig
 /home/medo/.nixos 
+/home/medo/.config/fetchit

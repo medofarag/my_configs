@@ -1,0 +1,36 @@
+>> sudo pacman -Sy gnupg archlinux-keyring artix-keyring artix-archlinux-support
+>> sudo pacman-key --init
+>> sudo pacman-key --populate archlinux artix
+>> sudo pacman-key --refresh-keys
+# This might take a few minutes. If you encounter errors, try specifying a different keyserver in /etc/pacman.d/gnupg/gpg.conf
+>> sudo pacman -Sc
+
+>> sudo vim /etc/pacman.conf # Go to the End of file and add these lines
+
+# Artix
+[system]
+Include = /etc/pacman.d/mirrorlist
+
+[world]
+Include = /etc/pacman.d/mirrorlist
+
+[galaxy]
+Include = /etc/pacman.d/mirrorlist
+
+[lib32]
+Include = /etc/pacman.d/mirrorlist
+
+# Arch
+[extra]
+Include = /etc/pacman.d/mirrorlist-arch
+
+[multilib]
+Include = /etc/pacman.d/mirrorlist-arch
+
+>> wget https://archlinux.org/mirrorlist/all/ -O /etc/pacman.d/mirrorlist-arch
+
+>> nano /etc/pacman.d/mirrorlist-arch # Uncomment this line
+
+Server = https://fastly.mirror.pkgbuild.com/$repo/os/$arch
+
+>> sudo pacman -Syy

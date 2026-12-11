@@ -8,7 +8,7 @@
   "margin-right": 2,
   "margin-left": 2,
   "modules-left": [
-    "custom/powermenu",
+    // "custom/powermenu",
     "sway/workspaces",
     "sway/mode",
     // "custom/recorder",

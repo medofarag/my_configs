@@ -62,6 +62,29 @@ Step 8 : Boot Loader
 >> grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=grub   # for UEFI systems
 >> grub-mkconfig -o /boot/grub/grub.cfg
 
+# or limine
+
+>> sudo efibootmgr \                                                                                        11:15:15
+         --create \
+         --disk /dev/sda \
+         --part 1 \
+         --loader /EFI/limine/BOOTX64.efi \
+         --label "Limine" \
+         --unicode
+
+>> mkdir -p /boot/EFI/arch-limine
+>> cp /usr/share/limine/BOOTX64.EFI /boot/EFI/arch-limine/
+>> nano /boot/limine.conf
+
+timeout: 5
+
+/Artix linux
+      protocol: linux
+      path: boot():/vmlinuz-linux
+      cmdline: root=UUID=f9f044c7-6c87-436a-b8c3-8d84e07435b6 rw
+      module_path: boot():/initramfs-linux.img
+
+
 Step 9 : set root password with passwd command
 Step 10 : add user
 
